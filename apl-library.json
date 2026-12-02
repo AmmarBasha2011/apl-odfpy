@@ -1,0 +1,20 @@
+{
+  "name": "odfpy",
+  "package": "odfpy",
+  "version": "1.0.0",
+  "title": "مكتبة odfpy — ملفات OpenDocument للغة APL",
+  "description": "ملفات OpenDocument. كلمات عربية للغة APL تلف حزمة odf.",
+  "entry": "odfpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "odfpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odfpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odfpy"
+}
